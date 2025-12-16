@@ -1,0 +1,16 @@
+# Fisiere Python compilate
+__pycache__/
+*.pyc
+
+# Fisiere de mediu si secrete
+.env
+.venv
+env/
+venv/
+
+# Fisiere generate de IDE
+.vscode/
+
+# Fisiere de date (nu vrem CSV-urile reale pe net daca sunt confidentiale)
+# Dar pt demo-ul asta putem lasa csv-ul.
+# raport_zilnic.txt
